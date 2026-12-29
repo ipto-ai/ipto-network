@@ -1,0 +1,5 @@
+{
+  "kind": "dataset",
+  "modality": "tabular",
+  "name": "Fictional invoices"
+}

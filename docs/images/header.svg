@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1200" height="400" viewBox="0 0 1200 400" role="img" aria-labelledby="title">
+  <title id="title">IPTO Network — CLI, MCP and skills for AI data suppliers</title>
+  <defs>
+    <radialGradient id="sky" cx=".78" cy=".48" r=".7">
+      <stop stop-color="#5738b6"/><stop offset=".47" stop-color="#221954"/><stop offset="1" stop-color="#100e27"/>
+    </radialGradient>
+    <linearGradient id="violet" x2=".8" y2="1"><stop stop-color="#9876ff"/><stop offset="1" stop-color="#4631cf"/></linearGradient>
+    <radialGradient id="world" cx=".32" cy=".23" r=".79">
+      <stop stop-color="#9a80ff"/><stop offset=".44" stop-color="#6741ee"/><stop offset=".86" stop-color="#291b77"/><stop offset="1" stop-color="#4b3fc5"/>
+    </radialGradient>
+    <linearGradient id="ring"><stop stop-color="#735bfb"/><stop offset=".42" stop-color="#c6fff2"/><stop offset="1" stop-color="#81f4d4"/></linearGradient>
+    <pattern id="stars" width="106" height="88" patternUnits="userSpaceOnUse">
+      <path d="M14 42h8m-4-4v8" stroke="#ccbeff"/><circle cx="76" cy="18" r="1.5" fill="#81f4d4"/>
+    </pattern>
+    <g id="packet" stroke-linejoin="round" stroke-width="2">
+      <path d="M-27 12 0-2 27 12 0 26Z" fill="#81f4d4" stroke="#81f4d4"/>
+      <path d="M-27 0 0-14 27 0 0 14Z" fill="#a791ff" stroke="#271b69" stroke-width="5"/>
+      <path d="M-27-12 0-26 27-12 0 2Z" fill="white" stroke="#271b69" stroke-width="5"/>
+    </g>
+    <g id="node" fill="#81f4d4">
+      <circle r="15" opacity=".25"/><circle r="7" stroke="#302071" stroke-width="2"/>
+    </g>
+    <g id="arc" fill="none" stroke="url(#ring)">
+      <path d="M-235 0A235 62 0 0 0 235 0" stroke-width="3"/>
+      <path d="M-247 0A247 74 0 0 0 247 0" stroke-dasharray="2 8" stroke-width="2"/>
+    </g>
+  </defs>
+  <rect width="1200" height="400" rx="26" fill="url(#sky)"/>
+  <rect x="650" width="550" height="400" rx="26" fill="url(#stars)" opacity=".48"/>
+  <g transform="translate(933 200)">
+    <circle r="176" fill="none" stroke="#9783ff" stroke-dasharray="2 10" stroke-width="3"/>
+    <use xlink:href="#arc" transform="rotate(157)"/>
+    <ellipse rx="225" ry="72" transform="rotate(36)" stroke="#ac96ff" stroke-width="2" fill="none"/>
+    <g transform="rotate(-16)">
+      <circle r="139" fill="url(#world)" stroke="#d3c8ff" stroke-width="3"/>
+      <g fill="none" stroke="#d9d2ff" stroke-width="1.5" opacity=".56">
+        <ellipse rx="48" ry="139"/><ellipse rx="90" ry="139"/><ellipse rx="124" ry="139"/>
+        <path d="M0-139V139M-139 0Q0 61 139 0M-132-44Q0 17 132-44M-132 44Q0 105 132 44M-108-87Q0-42 108-87M-108 87Q0 132 108 87M-72-119Q0-92 72-119"/>
+      </g>
+      <path d="M-117 46Q-101-77 0-14Q83-120 114 53M-41-68Q-20-45 0-14Q20 42 74 95" fill="none" stroke="#a7ffea" stroke-width="2.5"/>
+      <use xlink:href="#node" x="-117" y="46"/><use xlink:href="#node" y="-14"/>
+      <use xlink:href="#node" x="-41" y="-68"/><use xlink:href="#node" x="114" y="53"/>
+      <use xlink:href="#node" x="74" y="95"/>
+    </g>
+    <path d="M-182-132A225 72 36 0 0 182 132" fill="none" stroke="#c4afff" stroke-width="2"/>
+    <use xlink:href="#arc" transform="rotate(-23)"/>
+    <use xlink:href="#packet" transform="translate(-182 -132) scale(.77)"/>
+    <use xlink:href="#packet" transform="translate(198 -109) scale(.92)"/>
+    <use xlink:href="#packet" transform="translate(-158 109) scale(1.18)"/>
+    <use xlink:href="#node" x="182" y="132"/>
+  </g>
+  <g transform="translate(72 68)">
+    <rect width="64" height="64" rx="18" fill="url(#violet)"/>
+    <path fill="#fff" d="m9 22 23-12 23 12-23 12z"/>
+    <path fill="#d9d2ff" d="m9 32 6-3 17 9 17-9 6 3-23 12z"/>
+    <path fill="#81f4d4" d="m9 42 6-3 17 9 17-9 6 3-23 12z"/>
+  </g>
+  <g font-family="Arial, sans-serif">
+    <text x="66" y="251" fill="white" font-size="94" font-weight="700" letter-spacing="-5">IPTO <tspan fill="#81f4d4">Network</tspan></text>
+    <text x="72" y="317" font-size="32" fill="#d9d2ff">CLI · MCP · Skills for AI data suppliers</text>
+  </g>
+</svg>

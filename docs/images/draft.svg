@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="510" viewBox="0 0 1200 510" role="img" aria-labelledby="title">
+  <title id="title">ipto-network draft listing.json previews the fictional tabular dataset locally. The output reports sent: false.</title>
+  <rect width="1200" height="510" rx="24" fill="#100e27"/>
+  <path d="M0 24Q0 0 24 0H1176Q1200 0 1200 24V75H0Z" fill="#25204b"/>
+  <g fill="none" stroke="#81f4d4" stroke-width="4" stroke-linecap="round" stroke-linejoin="round">
+    <path d="m42 25 13 12-13 12m20 0h16"/>
+    <rect x="948" y="32" width="24" height="20" rx="4"/><path d="M952 32V25a8 8 0 0 1 16 0v7"/>
+  </g>
+  <g font-family="Arial, sans-serif" font-size="26" font-weight="700">
+    <text x="102" y="47" fill="white">Listing preview</text>
+    <text x="990" y="47" fill="#81f4d4">Local only</text>
+  </g>
+  <g font-family="Consolas, 'Liberation Mono', monospace" font-size="28" fill="#eeeaff">
+    <text x="42" y="133"><tspan fill="#81f4d4">$</tspan> ipto-network <tspan fill="#c1abff">draft</tspan> listing.json</text>
+    <text x="42" y="188">{</text>
+    <text x="76" y="223">"path": <tspan fill="#81f4d4">"listings"</tspan>,</text>
+    <text x="76" y="258">"preview": {</text>
+    <text x="110" y="293">"kind": <tspan fill="#81f4d4">"dataset"</tspan>,</text>
+    <text x="110" y="328">"modality": <tspan fill="#81f4d4">"tabular"</tspan>,</text>
+    <text x="110" y="363">"name": <tspan fill="#81f4d4">"Fictional invoices"</tspan></text>
+    <text x="76" y="398">},</text>
+    <text x="76" y="433">"sent": <tspan fill="#ffca8b" font-weight="bold">false</tspan></text>
+    <text x="42" y="468">}</text>
+  </g>
+</svg>
