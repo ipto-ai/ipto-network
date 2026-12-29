@@ -104,6 +104,10 @@ Get `TIMESTAMP` from the latest `listings` result. Check the [response example](
 
 ## Connect an assistant
 
+**Hosted MCP (pending rollout):** After deployment, add `https://network.ipto.ai/mcp` as a Streamable HTTP server. Create a read-only bearer credential in **Account → Connected apps** and save it in your connector's secure settings. [Hosted setup and compatibility](docs/mcp.md#hosted-connection-pending-deployment).
+
+**Local MCP:** Use the installed CLI for hosts that support stdio.
+
 Run `ipto-network mcp-config` to print a configuration using the installed executable's absolute path. Merge that entry into a trusted MCP host. A host that resolves your `PATH` can also use:
 
 ```json

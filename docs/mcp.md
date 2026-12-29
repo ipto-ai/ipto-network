@@ -1,5 +1,17 @@
 # IPTO supplier marketplace over MCP
 
+## Hosted connection (pending deployment)
+
+For a trusted connector that supports **Streamable HTTP** and a custom **Bearer** credential, use `https://network.ipto.ai/mcp`. No CLI installation is needed.
+
+1. Sign in to [IPTO Network](https://network.ipto.ai/account) and open **Account → Connected apps**. Check the supplier name and select **Create read-only token**.
+2. Enter the server URL and save the one-time display value in the connector's secure bearer-token field. If it accepts secret headers instead, set `Authorization` to `Bearer ` followed by the value. Keep the token out of chat, URLs, screenshots and checked-in settings.
+3. Discover the eight tools below. Try asking for unanswered requests. Revoke the connection under **Account** when finished. Create separate credentials for separate hosts. Grants expire after 12 idle hours or 30 days total.
+
+Hosted access is supplier-only. OAuth-only connectors need another connection method. The hosted server accepts JSON over POST, supports protocol versions `2025-03-26`, `2025-06-18` and `2025-11-25`, and does not open an SSE channel. It excludes commercial fields, but names and opted-in briefs can contain sensitive text. Use only trusted hosts.
+
+## Local connection (stdio)
+
 Use a trusted MCP host. Tool results can enter the host's conversation, logs and model context. Anyone controlling the host can invoke the reads available to the signed-in supplier, including the optional buyer brief.
 
 1. Run `ipto-network login` separately on the same machine, under the same OS user and network environment as the host.
